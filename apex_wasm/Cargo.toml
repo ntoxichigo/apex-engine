@@ -1,17 +1,17 @@
 [package]
 name = "apex_wasm"
-version.workspace = true
-edition.workspace = true
-authors.workspace = true
-license.workspace = true
+version = "0.1.0"
+edition = "2021"
+authors = ["Project Apex Team"]
+license = "MIT"
 
 [dependencies]
 apex_core = { path = "../apex_core" }
-wasmtime = { workspace = true }
-wat = { workspace = true }
-serde = { workspace = true }
-serde_json = { workspace = true }
-thiserror = { workspace = true }
-tracing = { workspace = true }
-uuid = { workspace = true }
-anyhow = { workspace = true }
+wasmtime = "26.0"
+wat = "1.219"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+uuid = { version = "1.6", features = ["v4", "serde"] }
+anyhow = "1.0"
