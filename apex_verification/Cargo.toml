@@ -2,15 +2,16 @@
 name = "apex_verification"
 version = "0.1.0"
 edition = "2021"
+authors = ["Project Apex Team"]
+license = "MIT"
 
 [dependencies]
 apex_core = { path = "../apex_core" }
 z3 = { version = "0.12", optional = true }
 serde = { version = "1.0", features = ["derive"] }
-serde_json = "1.0"
 thiserror = "1.0"
-uuid = { version = "1.0", features = ["v4", "serde"] }
+tracing = "0.1"
 
 [features]
 default = []
-formal-verification = ["z3"]
+formal = ["z3"]
