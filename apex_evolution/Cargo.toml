@@ -1,0 +1,15 @@
+[package]
+name = "apex_evolution"
+version = "0.1.0"
+edition = "2021"
+authors = ["Project Apex Team"]
+license = "MIT"
+
+[dependencies]
+apex_core = { path = "../apex_core" }
+apex_cognitive = { path = "../apex_cognitive" }
+serde = { version = "1.0", features = ["derive"] }
+rand = "0.8"
+tracing = "0.1"
+thiserror = "1.0"
+uuid = { version = "1.6", features = ["v4", "serde"] }
